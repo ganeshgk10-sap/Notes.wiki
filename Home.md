@@ -14,6 +14,8 @@
 
 > ABAP ON CLOUD - https://dam.sap.com/mac/app/e/pdf/preview/embed/7YM5vMP?ltr=a&rc=10&doi=SAP1280868&includeSapBrandedWraper=true
 
+> Integration Suite - https://pages.community.sap.com/topics/integration-suite
+
 > https://community.sap.com/t5/technology-blog-posts-by-sap/attribute-based-access-control-abac-field-masking-scenario-in-mm03-with/ba-p/13442061
 
 Access J4C here: https://jouleforconsultants.eu10.sapdas.cloud.sap/joule
