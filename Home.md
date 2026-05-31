@@ -1,5 +1,7 @@
 > BTP Admin Questions
 
+> https://github.com/ollama/ollama/blob/main/docs/api.md
+
 > Multitenant
 
 > How to connect On-premise from BTP - Using Cloud Connector
