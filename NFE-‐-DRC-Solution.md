@@ -32,3 +32,8 @@ https://api.sap.com/api/nfe_status_service/overview
  
 NF-e Admin
 https://api.sap.com/api/nfe_admin/overview
+
+
+
+
+<img width="811" height="384" alt="image" src="https://github.com/user-attachments/assets/0ef82b6f-a695-4273-97d5-a7125f1de157" />
